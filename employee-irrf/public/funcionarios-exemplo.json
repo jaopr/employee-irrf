@@ -1,0 +1,30 @@
+[
+  {
+    "nome": "Ana Lima",
+    "cpf": "123.456.789-00",
+    "salarioBruto": 5000.00,
+    "descontoPrevidencia": 550.00,
+    "numeroDependentes": 1
+  },
+  {
+    "nome": "Bruno Souza",
+    "cpf": "987.654.321-00",
+    "salarioBruto": 2100.00,
+    "descontoPrevidencia": 231.00,
+    "numeroDependentes": 0
+  },
+  {
+    "nome": "Carla Mendes",
+    "cpf": "111.222.333-44",
+    "salarioBruto": 3500.00,
+    "descontoPrevidencia": 385.00,
+    "numeroDependentes": 2
+  },
+  {
+    "nome": "Diego Rocha",
+    "cpf": "555.666.777-88",
+    "salarioBruto": 8000.00,
+    "descontoPrevidencia": 880.00,
+    "numeroDependentes": 3
+  }
+]
